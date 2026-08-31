@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wiki-hourly"
+version = "0.1.0"
+description = "Get a desktop notification for a random Wikipedia article every hour."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Jinshin2534" }]
+
+[project.scripts]
+wiki-hourly = "wiki_hourly.cli:main"
